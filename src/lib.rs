@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-automated-installation: automated installation component model.
 //!
 //! Real implementation: installations, events, validation, deterministic storage.
