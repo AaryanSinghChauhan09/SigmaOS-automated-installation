@@ -1,6 +1,6 @@
 ---
 name: sigmaos-automated-installation-maintenance
-description: Maintain SigmaOS-automated-installation (system): Automated Installation
+description: "Maintain SigmaOS-automated-installation (system): Automated Installation"
 ---
 
 # SigmaOS-automated-installation Maintenance & Parity Skill
