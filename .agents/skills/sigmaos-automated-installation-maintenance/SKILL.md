@@ -45,8 +45,13 @@ Use this skill whenever modifying `SigmaOS-automated-installation` code, tests, 
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
-
+- Map unattended installs onto the d-i preseed path
+  (`SigmaOS-ISO/config/includes.installer/preseed.cfg`) and the
+  `SigmaOS-installer-config` schema — one source of answers.
+- `--dry-run` must produce a full plan (partition, packages, users) without
+  touching disks; CI must be able to run it deterministically.
+- Exit codes must distinguish plan/validation failure from execution
+  failure for CI gating.
 
 ### 3.3 Build & Test Commands
 
