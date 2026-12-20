@@ -56,6 +56,14 @@ Architectural and reliability patterns inspired by mature open-source components
 
 - [ ] Deliver declared next milestone: Hardware and runtime integration.
 
+### 4.1a Debian-Edition Readiness
+
+- [ ] Map to the Debian unattended-install path: d-i `auto=true` + preseed
+      (`SigmaOS-ISO/config/includes.installer/preseed.cfg`); keep schema
+      aligned with `SigmaOS-installer-config`.
+- [ ] `--dry-run` default, explicit confirmation for destructive ops,
+      deterministic failure exits for CI.
+
 ### 4.2 Architecture & Feature Roadmap (Containers, Virtualization, Cloud & Observability)
 
 1. Support rootless OCI/QEMU isolation, cgroups v2 quotas, and idempotent state reconciliation (Podman/Kubernetes pattern).
