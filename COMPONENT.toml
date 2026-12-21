@@ -7,7 +7,7 @@ description = "Automated Installation"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-automated-installation"]
 depends_on = []
 
 [maturity]
