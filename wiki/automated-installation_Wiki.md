@@ -1,6 +1,6 @@
 # SigmaOS-automated-installation Component Wiki
 
-Automated Installation
+Automated installation — unattended-install answer-file model plus preflight checks
 
 ## Component contract
 

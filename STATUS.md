@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Automated Installation
+- **Description:** Automated installation — unattended-install answer-file model plus preflight checks
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-automated-installation` · Version `0.1.0` · Kind `cloud` · Category `Cloud`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

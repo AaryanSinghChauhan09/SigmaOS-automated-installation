@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-automated-installation
-- **Description:** Automated Installation
+- **Description:** Automated installation — unattended-install answer-file model plus preflight checks
 - **Implementation:** Rust — 3 source file(s), ~450 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

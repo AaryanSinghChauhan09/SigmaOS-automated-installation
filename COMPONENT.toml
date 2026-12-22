@@ -3,7 +3,7 @@ name = "SigmaOS-automated-installation"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Automated Installation"
+description = "Automated installation — unattended-install answer-file model plus preflight checks"
 upstream = []
 
 [contract]

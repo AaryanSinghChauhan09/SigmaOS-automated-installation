@@ -1,6 +1,6 @@
 # SigmaOS-automated-installation
 
-- **Description:** Automated Installation
+- **Description:** Automated installation — unattended-install answer-file model plus preflight checks
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~433 non-empty LOC
 - **Tests:** `tests/` present
