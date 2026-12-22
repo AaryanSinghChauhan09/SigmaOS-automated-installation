@@ -4,7 +4,7 @@ Automated Installation
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-automated-installation`
 - **Maturity:** Implemented
 - **Language:** rust
 
