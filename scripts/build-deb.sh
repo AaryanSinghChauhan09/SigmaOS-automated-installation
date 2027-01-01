@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Automated installation — unattended-install answer-file model plus preflight checks
- Automated installation — unattended-install answer-file model plus preflight checks
+ SigmaOS component: Automated installation — unattended-install answer-file model plus preflight checks
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
