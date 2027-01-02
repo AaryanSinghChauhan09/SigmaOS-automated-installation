@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [automated-installation_Wiki](automated-installation_Wiki.md) — SigmaOS-automated-installation Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-automated-installation — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-automated-installation — Regression Matrix
 - [SIGMAOS-AUTOMATED-INSTALLATION_Wiki](SIGMAOS-AUTOMATED-INSTALLATION_Wiki.md) — SigmaOS-SigmaOS-automated-installation Component Wiki
 
