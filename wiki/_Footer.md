@@ -1,0 +1,1 @@
+**SigmaOS-automated-installation** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-automated-installation) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-automated-installation/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
