@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-automated-installation"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-automated-installation" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_automated_installation" \
         "${STAGE}/usr/bin/sigmaos-automated-installation"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-automated-installation/copyright"
